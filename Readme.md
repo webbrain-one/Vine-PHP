@@ -1,6 +1,8 @@
+
+
 # Vine PHP
 
-This is a small PHP library to download vine videos based on a tag.
+This is a small PHP library to retrieve vine video URLs based on a tag.
 
 It is just a testing class for the Vine API, It will probably break a lot
 
